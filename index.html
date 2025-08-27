@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perguntas de git</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body> <header><h1>Quiz de git</h1></header>
+    <section>
+    <script>
+        var resposta1=0;
+        var resposta2=0;
+        var resposta3=0;
+        var resposta4=0;
+        var resposta5=0;
+        var resposta6=0;
+        var resposta7=0;
+        var resposta8=0;
+        var resposta9=0;
+        var resposta10=0;
+        
+
+        let pg1=Number(prompt('Por que o Git foi criado?\n 1) Para substituir o BitKeeper, que estava sendo comercializado\n 2) Para facilitar a colaboração em projetos de código aberto\n 3) Para criar uma ferramenta de controle de versão centralizada\n 4) Para aumentar a velocidade do desenvolvimento de software'));
+        if (pg1==1) {
+              resposta1=resposta1 + 1;
+        } 
+
+        let pg2=Number(prompt('Qual sistema de versionamento foi utilizado anteriormente para o desenvolvimento do kernel do Linux antes do Git?\n 1) SVN \n 2) CVS\n 3) BitKeeper\n 4)  Mercurial'));
+        if (pg2==3) {
+               resposta2=resposta2 + 1;
+        }
+        
+        let pg3=Number(prompt('O que causou a revogação do acesso gratuito ao BitKeeper pelos desenvolvedores do kernel do Linux?\n 1) Um erro técnico nos servidores \n 2) A empresa BitMoover decidiu cobrar pelo uso \n 3) A falha na sincronização dos repositórios\n 4)  A violação da licença feita por Andrew Tridgell'));
+        if (pg3==4) {
+              resposta3=resposta + 1;
+        }   
+        
+        let pg4=Number(prompt('Qual foi a filosofia adotada na criação do Git, e como ela se relaciona com o Linux?\n 1) Software proprietário, com foco em licenciamento \n 2) Software livre e descentralizado, como o Linux \n 3) Sistema centralizado para maior controle\n 4)  Exclusividade para uso dentro de grandes empresas'));
+        if (pg4==2) {
+             resposta4=resposta4 + 1;
+        } 
+        let pg5=Number(prompt('O que o sistema CVS permitia que os desenvolvedores fizessem?\n 1) Criar apenas um repositório de código \n 2) Trabalhar em múltiplos fluxos de desenvolvimento simultaneamente \n 3) Armazenar apenas versões de arquivos binários \n 4) Subir código diretamente para o GitHub'));
+        if (pg5==3) {
+             resposta5=resposta5 + 1;
+        } 
+        let pg6=Number(prompt('Quais foram as melhorias do SVN em relação ao CVS?\n 1) Introdução de novos comandos como Rename e Move \n 2) Adoção de controle centralizado de versão \n 3) Suporte apenas a arquivos de texto\n 4) ) Remoção de branches do sistema'));
+        if (pg6==1) {
+              resposta6=resposta6 + 1;
+        } 
+        let pg7=Number(prompt('Quais são algumas das principais vantagens do Git?\n 1) Facilidade de uso e simplicidade \n 2) Rapidez nas operações locais e autonomia para trabalhar offline \n 3)Exige conexão constante com o servidor central\n 4)  Menor uso de espaço no repositório local'));
+        if (pg7==2) {
+            resposta7=resposta7 + 1;
+        } 
+        let pg8=Number(prompt('Quais são as principais desvantagens do Git?\n 1) Curva de aprendizado e comandos complexos \n 2) Fácil instalação e configuração \n 3) Melhor para arquivos binários grandes\n 4)  Falta de suporte para sistemas descentralizados'));
+        if (pg8==1) {
+             resposta8=resposta8 + 1;
+        } 
+        let pg9=Number(prompt('Qual comando do Git é usado para inicializar um novo repositório?\n 1) git start \n 2) git init \n 3) git clone\n 4)git push'));
+        if (pg9==2) {
+             resposta9=resposta9 + 1;
+        } 
+        let pg10=Number(prompt('Qual a principal diferença entre Git e GitHub?\n 1) O Git é uma plataforma de desenvolvimento de software, enquanto o GitHub é um sistema de controle de versão \n 2) O GitHub facilita a colaboração online, enquanto o Git é apenas uma ferramenta de versionamento \n 3)O Git é centralizado, enquanto o GitHub é descentralizado\n 4)  O GitHub não possui repositórios públicos, ao contrário do Git'));
+        if (pg10==2) {
+             resposta10=resposta10 + 1;
+        } 
+       
+        
+        if (resposta1==0) {
+            document.write('Você errou a pergunta 1 a resposta certa erra a 1) Para substituir o BitKeeper, que estava sendo comercializado <br> ');
+        }
+        else{
+            document.write('Você acertou a pegunta 1 parabens!!<br>');
+        }
+
+        if (resposta2==0) {
+             document.write('Você errou a pergunta 2 a resposta certa erra a 3) BitKeeper <br>');
+        }
+        else{
+            document.write('Você acertou a pegunta 2 parabens!! <br>');
+        }
+
+        if (resposta3==0) { 
+            document.write('Você errou a pergunta 3 a resposta certa erra a 4) A violação da licença feita por Andrew Tridgell<br>');
+        }
+        else{
+            document.write('Você acertou a pegunta 3 parabens!! <br>');
+        }
+
+        if (resposta4==0) {
+            document.write('Você errou a pergunta 4 a resposta certa erra a 2) Software livre e descentralizado, como o Linux <br>');
+        }
+        else{
+            document.write('Você acertou a pegunta 4 parabens!! <br>');
+        }
+
+        if (resposta5==0) {
+            document.write('Você errou a pergunta 5 a resposta certa erra a 3) Armazenar apenas versões de arquivos binários<br> ');
+        }
+        else{
+            document.write('Você acertou a pegunta 5 parabens!!<br>');
+
+        }
+        if (resposta6==0) {
+            document.write('Você errou a pergunta 6 a resposta certa erra a 1) Introdução de novos comandos como Rename e Move <br>');
+        }
+        else{
+            document.write('Você acertou a pegunta  6 parabens!! <br>');
+        }
+
+        if (resposta7==0) {
+             document.write('Você errou a pergunta 7 a resposta certa erra a 2) Rapidez nas operações locais e autonomia para trabalhar offline <br> ');      
+          }
+        else{
+            document.write('Você acertou a pegunta 7 parabens!! <br>');
+        }
+
+        if (resposta8==0) {
+             document.write('Você errou a pergunta 8 a resposta certa erra a 1) Curva de aprendizado e comandos complexos <br> ');
+        }
+        else{
+            document.write('Você acertou a pegunta 8 parabens!! <br>');
+        }
+
+        if (resposta9==0) {
+           document.write('Você errou a pergunta 9 a resposta certa erra a 2) git init  <br>'); 
+        }
+        else{
+            document.write('Você acertou a pegunta 9 parabens!! <br>');
+        }
+
+        if (resposta10==0) {
+             document.write('Você errou a pergunta 10 a resposta certa erra a 2) O GitHub facilita a colaboração online, enquanto o Git é apenas uma ferramenta de versionamento <br> ');
+        }
+        else{
+            document.write('Você acertou a pegunta 10 parabens!! <br>');
+        }
+        var acertos=resposta1+resposta2+resposta3+resposta4+resposta5+resposta6+resposta7+resposta8+resposta9+resposta10
+        document.write('Você acertou: '+acertos)
+    </script>
+    </section>
+</body>
+</html>
